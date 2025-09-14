@@ -1,0 +1,21 @@
+venv/
+
+.env
+
+pycache/
+
+*.py[cod]
+
+*$py.class
+
+.vscode/
+
+.idea/
+
+*.log
+
+Arquivos de sistema
+
+.DS_Store
+
+Thumbs.db

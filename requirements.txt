@@ -1,0 +1,15 @@
+supabase==1.0.3
+
+requests==2.31.0
+
+python-dotenv==1.0.0
+
+pandas==2.1.1
+
+sqlalchemy==2.0.21
+
+psycopg2-binary==2.9.9
+
+aiohttp==3.9.0b0
+
+typing-extensions==4.8.0
