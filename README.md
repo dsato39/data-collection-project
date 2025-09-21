@@ -1,4 +1,5 @@
 📊 Data Collection Project
+
 🌟 Descrição
 Projeto de coleta automatizada de dados de múltiplas APIs, utilizando Python e armazenamento no Supabase.
 
